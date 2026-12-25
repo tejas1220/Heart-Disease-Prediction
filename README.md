@@ -98,7 +98,6 @@ The interface is designed to make the prediction process simple, clear, and acce
 ```text
 ## 📂 Project Structure
 
-```text
 Heart-Disease-Prediction/
 │
 ├── Heart Disease Dataset.csv
